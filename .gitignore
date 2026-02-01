@@ -1,0 +1,28 @@
+
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+out/
+dist/
+
+# Testes e Cobertura
+*.test
+*.out
+coverage.txt
+profile.out
+
+# IDEs e Editores
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Variáveis de Ambiente
+.env
+
+# Dependências
+vendor/
